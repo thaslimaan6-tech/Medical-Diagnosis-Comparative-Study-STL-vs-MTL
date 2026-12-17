@@ -384,9 +384,6 @@ This project provided practical experience in:
 
 5. Paszke, A. et al. (2019). *PyTorch: An Imperative Style, High-Performance Deep Learning Library.* Advances in Neural Information Processing Systems, 32.
 
----
 
-## 📄 License
 
-This project was developed for academic and educational research purposes.
 
