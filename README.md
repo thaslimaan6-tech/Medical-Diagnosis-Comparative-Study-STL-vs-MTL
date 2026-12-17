@@ -5,7 +5,6 @@
 
 
 
-\
 
 
 ---
@@ -245,10 +244,19 @@ The project includes experimental visualisations such as:
 - Single-Task training and validation loss curves.
 - Single-Task training and validation accuracy curves.
 - Multi-Task training and validation loss curves.
+<img width="829" height="364" alt="image" src="https://github.com/user-attachments/assets/49470d43-8c0f-4a9a-900f-9bc7e0cdc302" />
+<img width="610" height="416" alt="image" src="https://github.com/user-attachments/assets/37cf0718-5119-44fc-9ffd-3f6650264866" />
+<img width="750" height="415" alt="image" src="https://github.com/user-attachments/assets/ea76612a-fd71-4345-a41b-68db21e76071" />
+
 - HAM10000 MTL confusion matrix.
 - Comparative performance bar charts.
 - Dataset-wise performance difference graphs.
 - Individual task training and validation loss plots.
+<img width="915" height="510" alt="image" src="https://github.com/user-attachments/assets/0d56191a-4f17-4ae3-9331-ed00ace9bc0f" />
+<img width="757" height="488" alt="image" src="https://github.com/user-attachments/assets/b20ad490-ed8b-4e6c-ae74-ebed0633ac9d" />
+<img width="973" height="616" alt="image" src="https://github.com/user-attachments/assets/3f599079-ac04-487a-ae3c-23a3fd86db04" />
+<img width="997" height="488" alt="image" src="https://github.com/user-attachments/assets/9e4096aa-32d9-4127-8c4d-beb24cf4efd6" />
+<img width="1001" height="614" alt="image" src="https://github.com/user-attachments/assets/1562801b-d276-45b1-a6a9-db5635002a77" />
 
 These visualisations help analyse training behaviour and compare the two learning strategies.
 
