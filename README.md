@@ -265,26 +265,16 @@ These visualisations help analyse training behaviour and compare the two learnin
 ## 📁 Project Structure
 
 ```text
+## 📁 Project Structure
+
+```text
 Medical-Diagnosis-Comparative-Study-STL-vs-MTL/
 │
-├── notebooks/
-│   └── Medical_MultiTask_Learning_Project.ipynb
-│
-├── results/
-│   ├── training_curves/
-│   ├── confusion_matrices/
-│   └── comparison_graphs/
-│
-├── report/
-│   └── Project_Report.pdf
-│
-├── README.md
-└── requirements.txt
+├── Medical_Multitasking_Learning.ipynb
+├── Medical_MTL_Presentation.pptx
+├── requirements.txt
+└── README.md
 ```
-
-*This is a suggested repository organisation. Add only the folders and files that are actually included in your GitHub repository.*
-
----
 
 ## 🚀 Running the Project
 
@@ -310,8 +300,6 @@ Open the project notebook:
 
 `notebooks/Medical_MultiTask_Learning_Project.ipynb`
 
-Alternatively, upload the notebook directly to Google Colab.
-
 ### Step 3: Install Dependencies
 
 Install the libraries required by the notebook. For example:
@@ -320,7 +308,6 @@ Install the libraries required by the notebook. For example:
 !pip install torch torchvision numpy pandas scikit-learn matplotlib seaborn
 ```
 
-Check the notebook for any additional dependencies before execution.
 
 ### Step 4: Configure the Datasets
 
